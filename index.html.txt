@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umutcan Arı</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0d0d0d;
+    color: #eee;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    text-align: center;
+}
+
+header a {
+    color: #aaa;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* SECTION */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+.card {
+    max-width: 600px;
+    margin: auto;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* PORTFOLIO */
+.portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.item {
+    width: 250px;
+    height: 180px;
+    background: #222;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    background: #333;
+}
+
+/* CONTACT */
+footer {
+    background: #000;
+    padding: 20px;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#">Ana Sayfa</a>
+    <a href="#about">Hakkımda</a>
+    <a href="#portfolio">Portföy</a>
+    <a href="#contact">İletişim</a>
+</header>
+
+<div class="hero">
+    <h1>Umutcan Arı</h1>
+    <p>Grafik Tasarım Öğrencisi</p>
+</div>
+
+<section id="about">
+    <h2>Hakkımda</h2>
+    <div class="card">
+        <p>
+            Ben Umutcan Arı, Denizli'de yaşayan bir grafik tasarım öğrencisiyim.
+            Tasarım dünyasına olan ilgim sayesinde kendimi sürekli geliştirmekteyim.
+            Minimal ve modern tasarım anlayışını benimsiyor, özgün işler üretmeye odaklanıyorum.
+        </p>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Portföy</h2>
+    <div class="portfolio">
+        <div class="item">Tasarım 1</div>
+        <div class="item">Tasarım 2</div>
+        <div class="item">Tasarım 3</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>İletişim</h2>
+    <div class="card">
+        <p>Instagram: @kullaniciadiniz</p>
+        <p>Email: mail@example.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Umutcan Arı</p>
+</footer>
+
+</body>
+</html>
